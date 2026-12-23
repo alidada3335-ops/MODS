@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "economy",
+  "version": "${version}",
+  "name": "Economy System",
+  "description": "Money, shop, selling, player market, daily rewards and leaderboard.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.economy.EconomyMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
